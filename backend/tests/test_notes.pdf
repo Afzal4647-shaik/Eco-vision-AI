@@ -1,0 +1,62 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 3194 >>
+stream
+BT /F1 12 Tf 72 720 Td (The operating system is system software that manages computer hardware and software resources.) Tj ET
+BT /F1 12 Tf 72 702 Td (CPU scheduling determines which process runs next on the processor.) Tj ET
+BT /F1 12 Tf 72 684 Td (Round Robin scheduling gives each process a fixed time quantum before switching.) Tj ET
+BT /F1 12 Tf 72 666 Td (Deadlock occurs when processes wait on each other in a circular chain.) Tj ET
+BT /F1 12 Tf 72 648 Td (Paging divides logical memory into fixed-size pages mapped to physical frames.) Tj ET
+BT /F1 12 Tf 72 630 Td (Virtual memory allows execution of processes larger than physical RAM.) Tj ET
+BT /F1 12 Tf 72 612 Td (Thrashing happens when excessive paging reduces useful CPU utilization.) Tj ET
+BT /F1 12 Tf 72 594 Td (Semaphores are integer variables used for process synchronization.) Tj ET
+BT /F1 12 Tf 72 576 Td (Bankers algorithm avoids deadlock by checking safe allocation states.) Tj ET
+BT /F1 12 Tf 72 558 Td (Process control blocks store scheduling information for each process.) Tj ET
+BT /F1 12 Tf 72 540 Td (The operating system is system software that manages computer hardware and software resources.) Tj ET
+BT /F1 12 Tf 72 522 Td (CPU scheduling determines which process runs next on the processor.) Tj ET
+BT /F1 12 Tf 72 504 Td (Round Robin scheduling gives each process a fixed time quantum before switching.) Tj ET
+BT /F1 12 Tf 72 486 Td (Deadlock occurs when processes wait on each other in a circular chain.) Tj ET
+BT /F1 12 Tf 72 468 Td (Paging divides logical memory into fixed-size pages mapped to physical frames.) Tj ET
+BT /F1 12 Tf 72 450 Td (Virtual memory allows execution of processes larger than physical RAM.) Tj ET
+BT /F1 12 Tf 72 432 Td (Thrashing happens when excessive paging reduces useful CPU utilization.) Tj ET
+BT /F1 12 Tf 72 414 Td (Semaphores are integer variables used for process synchronization.) Tj ET
+BT /F1 12 Tf 72 396 Td (Bankers algorithm avoids deadlock by checking safe allocation states.) Tj ET
+BT /F1 12 Tf 72 378 Td (Process control blocks store scheduling information for each process.) Tj ET
+BT /F1 12 Tf 72 360 Td (The operating system is system software that manages computer hardware and software resources.) Tj ET
+BT /F1 12 Tf 72 342 Td (CPU scheduling determines which process runs next on the processor.) Tj ET
+BT /F1 12 Tf 72 324 Td (Round Robin scheduling gives each process a fixed time quantum before switching.) Tj ET
+BT /F1 12 Tf 72 306 Td (Deadlock occurs when processes wait on each other in a circular chain.) Tj ET
+BT /F1 12 Tf 72 288 Td (Paging divides logical memory into fixed-size pages mapped to physical frames.) Tj ET
+BT /F1 12 Tf 72 270 Td (Virtual memory allows execution of processes larger than physical RAM.) Tj ET
+BT /F1 12 Tf 72 252 Td (Thrashing happens when excessive paging reduces useful CPU utilization.) Tj ET
+BT /F1 12 Tf 72 234 Td (Semaphores are integer variables used for process synchronization.) Tj ET
+BT /F1 12 Tf 72 216 Td (Bankers algorithm avoids deadlock by checking safe allocation states.) Tj ET
+BT /F1 12 Tf 72 198 Td (Process control blocks store scheduling information for each process.) Tj ET
+BT /F1 12 Tf 72 180 Td (.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000003487 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+3557
+%%EOF
