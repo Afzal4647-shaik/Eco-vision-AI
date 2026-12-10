@@ -7,11 +7,15 @@ Run (from the backend folder):
 """
 
 import os
+from pathlib import Path
 
 from dotenv import load_dotenv
 from flask import Flask, jsonify
 
-load_dotenv()
+# Load backend/.env regardless of the working directory. In production the app
+# is often started by a process manager from another folder, where a plain
+# load_dotenv() would silently miss the file.
+load_dotenv(Path(__file__).resolve().parent / ".env")
 
 from flask_cors import CORS  # noqa: E402
 
@@ -25,7 +29,15 @@ from routes.quiz import quiz_bp  # noqa: E402
 def create_app():
     app = Flask(__name__)
     app.config["MAX_CONTENT_LENGTH"] = 12 * 1024 * 1024  # 12 MB uploads
-    CORS(app, resources={r"/api/*": {"origins": "*"}})
+    # CORS_ORIGINS accepts a comma-separated list of allowed frontend origins.
+    # Defaults to "*" so development keeps working; set it in production.
+    cors_origins = os.getenv("CORS_ORIGINS", "*").strip() or "*"
+    origins = (
+        "*"
+        if cors_origins == "*"
+        else [origin.strip() for origin in cors_origins.split(",") if origin.strip()]
+    )
+    CORS(app, resources={r"/api/*": {"origins": origins}})
 
     app.register_blueprint(chat_bp)
     app.register_blueprint(notes_bp)

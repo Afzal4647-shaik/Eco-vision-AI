@@ -4,12 +4,17 @@ __pycache__/
 .venv/
 venv/
 backend/data/local_store.json
+# Real env files hold secrets - never commit them. Templates stay tracked.
 backend/.env
+backend/.env.*
+!backend/.env.example
 
 # Node
 node_modules/
 frontend/dist/
 frontend/.env
+frontend/.env.local
+frontend/.env.*.local
 
 # OS / editor
 .DS_Store
