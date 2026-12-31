@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "node --import ./scripts/rollup-wasm-hook.mjs node_modules/vite/bin/vite.js",
     "build": "node --import ./scripts/rollup-wasm-hook.mjs node_modules/vite/bin/vite.js build",
-    "preview": "node --import ./scripts/rollup-wasm-hook.mjs node_modules/vite/bin/vite.js preview"
+    "preview": "node --import ./scripts/rollup-wasm-hook.mjs node_modules/vite/bin/vite.js preview",
+    "start": "node server.mjs"
   },
   "dependencies": {
     "framer-motion": "^11.15.0",
