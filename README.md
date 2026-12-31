@@ -160,7 +160,7 @@ otherwise makes npm skip devDependencies - and Vite itself is a devDependency,
 so the build would fail with `Cannot find module .../node_modules/vite/bin/vite.js`.
 If a provider ignores `.npmrc`, set the install command explicitly to
 `npm install --include=dev` (or the env var `NPM_CONFIG_PRODUCTION=false`).
-Production API URL comes from `frontend/.env.production` (`VITE_API_URL`).
+Production API URL comes from `frontend/.env.production` (`VITE_API_BASE_URL`).
 
 ### Step 4 - Environment variables (optional)
 

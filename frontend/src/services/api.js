@@ -1,7 +1,7 @@
 /**
  * Thin REST client for the Flask backend.
  * In dev, Vite proxies /api -> http://localhost:5000 (see vite.config.js).
- * Override with VITE_API_URL in a .env file if the backend runs elsewhere.
+ * Override with VITE_API_BASE_URL in a .env file if the backend runs elsewhere.
  */
 const API_ORIGIN = (import.meta.env.VITE_API_BASE_URL || "").replace(/\/+$/, "");
 

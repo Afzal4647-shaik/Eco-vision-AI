@@ -48,7 +48,7 @@
 ### 2.1 Frontend (`frontend/`)
 
 - `App.jsx` - React Router with 8 routes nested in a shared `Layout` (persistent forest-green sidebar, top bar with live AI/DB status chips, toast overlay).
-- `services/api.js` - single REST client; all pages go through it. `VITE_API_URL` env var can point the SPA at a remote backend.
+- `services/api.js` - single REST client; all pages go through it. `VITE_API_BASE_URL` env var can point the SPA at a remote backend.
 - `components/` - `Layout` (sidebar + header), `Toast` (global success/error notifications), `Markdown` (dependency-free renderer for AI replies: bold, inline code, code blocks, bullets), `ui` (PageHeader, Card, Spinner, badges, empty states, fade-ins).
 - `pages/` - Dashboard, Assistant, Summarizer, QuizGenerator, Planner, Analytics, About, Settings.
 
